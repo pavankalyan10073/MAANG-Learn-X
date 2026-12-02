@@ -67,7 +67,7 @@ export function AppSidebar() {
       <SidebarHeader className="border-b border-sidebar-border">
         <Link to="/" className="flex items-center gap-2.5 px-2 py-3" onClick={handleNavigate}>
           <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full overflow-hidden">
-            <img src="/logo.png" alt="MAANG Learn X" className="h-full w-full object-cover border-0 rounded-full" />
+            <img src="/logo.png" alt="MAANG Learn X" className="h-full w-full object-cover border-0 rounded-full" width="40" height="40" loading="eager" decoding="async" fetchPriority="high" />
           </div>
           <div className="flex flex-col leading-tight min-w-0">
             <span className="text-sm font-bold tracking-tight">MAANG Learn X</span>

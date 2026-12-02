@@ -97,6 +97,10 @@ function VideoThumb({ thumb, group, video }: { thumb: string | null; group: type
       <img
         src={thumb}
         alt={video.title}
+        width={320}
+        height={180}
+        loading="lazy"
+        decoding="async"
         className="w-full h-44 sm:h-48 object-cover transition-transform duration-500 group-hover/vid:scale-105"
       />
     );
