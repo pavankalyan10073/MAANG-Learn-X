@@ -50,19 +50,9 @@ export const Route = createRootRoute({
       { rel: "apple-touch-icon", sizes: "180x180", href: "/logo.png" },
     ],
   }),
-  shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
 });
-
-function RootShell({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <HeadContent />
-      {children}
-    </>
-  );
-}
 
 function RootComponent() {
   return (
