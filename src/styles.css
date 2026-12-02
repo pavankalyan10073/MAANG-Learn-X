@@ -94,6 +94,7 @@
 [data-sidebar] { font-weight: 700; }
 
 @layer base {
+  html { overflow-x: hidden; }
   * { border-color: var(--color-border); }
   body {
     background-color: var(--color-background);
@@ -107,7 +108,9 @@
     font-style: normal;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
   }
+  img { max-width: 100%; height: auto; display: block; }
   h1, h2, h3, h4 { font-family: "Libre Baskerville", serif; font-weight: 500; font-style: normal; letter-spacing: -0.02em; }
 }
 
