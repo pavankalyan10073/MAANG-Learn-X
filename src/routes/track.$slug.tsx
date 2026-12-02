@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { trackBySlug, type Track } from "@/data/tracks";
 import { Card } from "@/components/ui/card";
+import { OptimizedImage } from "@/components/ui/optimized-image";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -905,11 +906,13 @@ function TrackPage() {
                   <div className="relative z-10">
                     {/* Image */}
                     <div className="relative overflow-hidden rounded-t-xl">
-                      <img
-                        src={section.image}
-                        alt={section.title}
-                        className="w-full h-44 sm:h-48 object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
+                    <OptimizedImage
+                      src={section.image}
+                      alt={section.title}
+                      width={125}
+                      height={100}
+                      className="w-full h-44 sm:h-48 object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
                       <div className="absolute top-3 left-3">
                         <Badge className="bg-background/80 backdrop-blur-sm text-foreground border-border/50 text-[10px] font-semibold tracking-wider">
                           {section.badge}

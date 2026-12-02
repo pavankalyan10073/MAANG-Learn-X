@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { tracks } from "@/data/tracks";
 import { Card } from "@/components/ui/card";
+import { OptimizedImage } from "@/components/ui/optimized-image";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRightIcon, SparklesIcon, TargetIcon, TrophyIcon, BookOpenIcon } from "@/components/icons";
@@ -94,9 +95,11 @@ function Index() {
                   <div className="relative z-10">
                     {/* Image Section */}
                     <div className="relative overflow-hidden rounded-t-xl">
-                      <img
+                      <OptimizedImage
                         src={t.image}
                         alt={t.title}
+                        width={125}
+                        height={100}
                         className="w-full h-48 sm:h-52 object-cover object-top transition-transform duration-500 group-hover:scale-105"
                       />
                       {/* Badge overlay on image */}

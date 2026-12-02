@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Card } from "@/components/ui/card";
+import { OptimizedImage } from "@/components/ui/optimized-image";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -157,9 +158,11 @@ function InternshipsPage() {
               <div className="relative z-10">
                 {/* Image Section */}
                 <div className="relative overflow-hidden rounded-t-xl">
-                  <img
+                  <OptimizedImage
                     src={domain.image}
                     alt={domain.title}
+                    width={125}
+                    height={100}
                     className="w-full h-48 sm:h-52 object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   {/* Badge overlay on image */}
