@@ -38,30 +38,7 @@ const practiceGroups = [
       { title: "20 Essential DSA Patterns by Kushal Vijay (Recommended)", url: "https://codolio.com/question-tracker/sheet/20-essential-dsa-patterns-by-kushal", tag: "20 Essential DSA Patterns by Kushal Vijay (Recommended)", desc: "20 Essential DSA Patterns by Kushal Vijay - 180 Questions", stars: 5, gradient: "from-green-500/20 via-emerald-500/10 to-transparent", thumbBg: "from-teal-600 to-cyan-700", thumbEmoji: "💼" },
     ],
   },
-  {
-    label: "30 Days DSA Bootcamp (Unstop)",
-    icon: "🚀",
-    gradient: "from-orange-500/20 via-red-500/10 to-transparent",
-    thumbBg: "from-orange-600 to-red-700",
-    items: [
-      { title: "30 Days DSA Bootcamp", url: "https://unstop.com/practice/company-preparation/30-days-dsa-bootcamp/day-introduction-to-programming-37651/basics-of-programming-37652", tag: "Bootcamp", desc: "Intensive 30-day bootcamp with daily DSA problems and solutions", stars: 3, gradient: "from-orange-500/20 via-amber-500/10 to-transparent", thumbBg: "from-orange-600 to-red-700", thumbEmoji: "🚀" },
-      { title: "GfG - 3741 Problems Sheet (Problem of the day)", url: "https://www.geeksforgeeks.org/explore?page=2&sortBy=submissions", tag: "Popular Problems - 3741", desc: "GfG List of 3741 Problems", stars: 5, gradient: "from-orange-500/20 via-amber-500/10 to-transparent", thumbBg: "from-orange-600 to-red-700", thumbEmoji: "🚀" },
-      { title: "TUF - 190 Problems Sheet (Recommended)", url: "https://takeuforward.org/dsa/strivers-sde-sheet-top-coding-interview-problems", tag: "Popular Problems - 190", desc: "Strivers SDE Sheet - Top Coding Interview Problems 190 Problems", stars: 5, gradient: "from-orange-500/20 via-amber-500/10 to-transparent", thumbBg: "from-orange-600 to-red-700", thumbEmoji: "🚀" },
-    ],
-  },
-  {
-    label: "Python Core & DSA Course with AI",
-    icon: "🤖",
-    gradient: "from-green-500/20 via-emerald-500/10 to-transparent",
-    thumbBg: "from-blue-600 to-indigo-700",
-    items: [
-      { title: "Python DSA Course with AI", url: "https://unstop.com/courses/python/python-dsa", tag: "Course", desc: "AI-powered Python DSA course with personalized learning path", stars: 3, gradient: "from-yellow-500/20 via-amber-500/10 to-transparent", thumbBg: "from-yellow-600 to-amber-700", thumbEmoji: "🤖" },
-      { title: "Python Basics with AI", url: "https://unstop.com/courses/python/python-basics", tag: "Course", desc: "Master Python fundamentals with AI-guided exercises", stars: 3, gradient: "from-yellow-500/20 via-amber-500/10 to-transparent", thumbBg: "from-yellow-600 to-amber-700", thumbEmoji: "🐍" },
-      { title: "Intermediate Python with AI", url: "https://unstop.com/courses/python/intermediate-coding-in-python-with-ai", tag: "Course", desc: "Level up your Python skills with intermediate concepts and AI support", stars: 2, gradient: "from-yellow-500/20 via-amber-500/10 to-transparent", thumbBg: "from-yellow-600 to-amber-700", thumbEmoji: "⚡" },
-      { title: "Ultimate Python Guide with AI", url: "https://unstop.com/courses/python/ultimate-python-guide", tag: "Course", desc: "The most comprehensive Python guide with AI-powered practice", stars: 3, gradient: "from-yellow-500/20 via-amber-500/10 to-transparent", thumbBg: "from-yellow-600 to-amber-700", thumbEmoji: "🏆" },
-    ],
-  },
-];
+  ];
 
 const stats = [
   { icon: ClipboardListIcon, value: "12", label: "Resources" },

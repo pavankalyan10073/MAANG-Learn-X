@@ -42,49 +42,30 @@ const videoGroups = [
           url: "https://youtube.com/playlist?list=PL8p2I9GklV454LdGfDOw0KkNazKuA-6B2&si=Ykyj02lxL856hOIe",
           desc: "Campus placement aptitude preparation covering quantitative aptitude, logical reasoning, verbal ability, shortcuts, tricks and placement-oriented practice questions",
           isPlaylist: true,
-        },
-        {
-          title: "Aptitude for Campus Placement — Avinash Singh (Unacademy)",
-          url: "https://youtube.com/playlist?list=PLk7ptZcI9vmjLJMjTSV2FkSNFaDOV-6cr&si=A3YMCp28qWZVMwwa",
-          desc: "Placement aptitude course covering arithmetic, algebra, probability, permutations & combinations, logical reasoning and interview-focused problem solving",
-          isPlaylist: true,
+          thumb: "https://i.ytimg.com/vi/hlyal4sR0m8/maxresdefault.jpg",
         },
         {
           title: "Aptitude Preparation — Playlist 1",
           url: "https://www.youtube.com/playlist?list=PLpyc33gOcbVADMKqylI__O_O_RMeHTyNK",
           desc: "Complete aptitude preparation covering quantitative, logical reasoning and verbal ability topics",
           isPlaylist: true,
+          thumb: "https://i.ytimg.com/vi/x0WkptLF6oE/maxresdefault.jpg",
         },
         {
           title: "Aptitude Preparation — Playlist 2",
           url: "https://www.youtube.com/playlist?list=PLpyc33gOcbVA4qXMoQ5vmhefTruk5t9lt",
           desc: "Comprehensive aptitude course with shortcuts, tricks and practice problems",
           isPlaylist: true,
+          thumb: "https://i.ytimg.com/vi/tnc9ojITRg4/maxresdefault.jpg",
         },
       ],
-  },
-  {
-    label: "Banking & Competitive Exams",
-    icon: "🏦",
-    color: "from-orange-500 to-red-600",
-    items: [
-      { title: "Feel Free to Learn Banking", url: "https://www.youtube.com/c/FeelFreetoLearnBanking/playlists", desc: "Banking exam aptitude playlists — quantitative aptitude, reasoning and English for competitive exams", isPlaylist: true },
-    ],
-  },
-  {
-    label: "Code360 — Aptitude Preparation",
-    icon: "🎓",
-    color: "from-green-500 to-emerald-600",
-    items: [
-      { title: "Aptitude Preparation — Code360 (Naukri)", url: "https://www.naukri.com/code360/guided-paths/aptitude-preparation", desc: "Structured guided path for aptitude preparation — topic-wise modules with practice questions", isPlaylist: false },
-    ],
   },
 ];
 
 const stats = [
-  { icon: FilmIcon, value: "4", label: "Playlists" },
+  { icon: FilmIcon, value: "3", label: "Playlists" },
   { icon: ClockIcon, value: "50+", label: "Hours" },
-  { icon: SparklesIcon, value: "3", label: "Channels" },
+  { icon: SparklesIcon, value: "1", label: "Channel" },
 ];
 
 function PlaylistThumb({ group }) {
@@ -174,7 +155,7 @@ function AptitudeVideosPage() {
 
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = video.thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

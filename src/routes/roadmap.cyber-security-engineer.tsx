@@ -3,6 +3,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CheckIcon, BookOpenIcon, Code2Icon, GraduationCapIcon, BrainIcon, LayersIcon, TargetIcon, SparklesIcon, DatabaseIcon, ArrowRightIcon, MapIcon, ExternalLinkIcon } from "@/components/icons";
+import { RoleRoadmap3D } from "@/data/role-roadmaps-3d";
 
 export const Route = createFileRoute("/roadmap/cyber-security-engineer")({
   head: () => ({ meta: [{ title: "Cyber Security Engineer Roadmap — MAANG Learn X" }, { name: "description", content: "Complete Cyber Security Engineer roadmap for 2026." }] }),
@@ -48,6 +49,7 @@ function CyberSecurityRoadmapPage() {
         <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-4">Networking + Linux + Security + Ethical Hacking + Cloud Security</p>
         <div className="flex flex-wrap items-center justify-center gap-2 mb-6">{["Cyber Security Engineer roles","Ethical Hacker roles","SOC Analyst roles","Penetration Tester roles"].map(t=><Badge key={t} variant="secondary" className="text-[10px] font-medium">{t}</Badge>)}</div>
       </section>
+      <RoleRoadmap3D slug="cyber-security-engineer" />
       <div className="space-y-8">{phases.map((phase)=>(
         <Card key={phase.label} className="relative overflow-hidden bg-card/60 backdrop-blur border-border p-5 sm:p-6 md:p-8">
           <div className="mb-6"><div className={`text-xs font-bold uppercase tracking-[0.15em] ${phase.accent} mb-1`}>{phase.label}</div><h2 className="text-xl sm:text-2xl font-bold mb-1">{phase.title}</h2><p className="text-sm text-muted-foreground">{phase.goal}</p></div>

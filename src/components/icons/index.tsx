@@ -451,6 +451,22 @@ export function ShieldCheckIcon({ className }: IconProps) {
   );
 }
 
+export function ShieldIcon({ className }: IconProps) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+    </svg>
+  );
+}
+
+export function CodeforcesIcon({ className }: IconProps) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={className}>
+      <path d="M4.5 7.5A1.5 1.5 0 0 1 6 6h1.5a1.5 1.5 0 0 1 1.5 1.5V9a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 9V7.5zm0 6A1.5 1.5 0 0 1 6 12h1.5a1.5 1.5 0 0 1 1.5 1.5v1.5a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5v-1.5zm6 0a1.5 1.5 0 0 1 1.5-1.5h1.5A1.5 1.5 0 0 1 15 13.5v1.5A1.5 1.5 0 0 1 13.5 15h-1.5a1.5 1.5 0 0 1-1.5-1.5v-1.5zm0-6A1.5 1.5 0 0 1 12 6h1.5A1.5 1.5 0 0 1 15 7.5V9A1.5 1.5 0 0 1 13.5 10.5h-1.5A1.5 1.5 0 0 1 10.5 9V7.5zm6 0A1.5 1.5 0 0 1 18 6h1.5A1.5 1.5 0 0 1 21 7.5V9a1.5 1.5 0 0 1-1.5 1.5H18a1.5 1.5 0 0 1-1.5-1.5V7.5z" />
+    </svg>
+  );
+}
+
 export function WhatsAppIcon({ className }: IconProps) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -604,10 +620,33 @@ export function CheckCircle2Icon({ className }: IconProps) {
   );
 }
 
-export function CodeforcesIcon({ className }: IconProps) {
+export function ServerIcon({ className }: IconProps) {
   return (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={className}>
-      <path d="M4.5 7.5A1.5 1.5 0 0 1 6 6h1.5a1.5 1.5 0 0 1 1.5 1.5V9a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 9V7.5zm0 6A1.5 1.5 0 0 1 6 12h1.5a1.5 1.5 0 0 1 1.5 1.5v1.5a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5v-1.5zm6 0a1.5 1.5 0 0 1 1.5-1.5h1.5A1.5 1.5 0 0 1 15 13.5v1.5A1.5 1.5 0 0 1 13.5 15h-1.5a1.5 1.5 0 0 1-1.5-1.5v-1.5zm0-6A1.5 1.5 0 0 1 12 6h1.5A1.5 1.5 0 0 1 15 7.5V9A1.5 1.5 0 0 1 13.5 10.5h-1.5A1.5 1.5 0 0 1 10.5 9V7.5zm6 0A1.5 1.5 0 0 1 18 6h1.5A1.5 1.5 0 0 1 21 7.5V9a1.5 1.5 0 0 1-1.5 1.5H18a1.5 1.5 0 0 1-1.5-1.5V7.5z" />
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+      <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+      <line x1="6" y1="6" x2="6.01" y2="6" />
+      <line x1="6" y1="18" x2="6.01" y2="18" />
+    </svg>
+  );
+}
+
+export function UserIcon({ className }: IconProps) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+      <circle cx="12" cy="7" r="4" />
+    </svg>
+  );
+}
+
+export function CalendarIcon({ className }: IconProps) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <rect width="18" height="18" x="3" y="4" rx="2" />
+      <path d="M16 2v4" />
+      <path d="M8 2v4" />
+      <path d="M3 10h18" />
     </svg>
   );
 }

@@ -54,13 +54,6 @@ export const subPageResources: SubPageResource[] = [
   r("dsa-prac-9", "Top 100 Liked Problems", "https://leetcode.com/studyplan/top-100-liked/", "practice", undefined, "DSA (300+ Problems)", "dsa", "Must Do Coding Questions", "practice"),
   r("dsa-prac-10", "Codolio Company Wise Prep", "https://codolio.com/", "practice", undefined, "DSA (300+ Problems)", "dsa", "Must Do Coding Questions", "practice"),
   r("dsa-prac-11", "20 Essential DSA Patterns by Kushal Vijay", "https://codolio.com/question-tracker/sheet/20-essential-dsa-patterns-by-kushal", "practice", undefined, "DSA (300+ Problems)", "dsa", "Must Do Coding Questions", "practice"),
-  r("dsa-prac-12", "30 Days DSA Bootcamp", "https://unstop.com/practice/company-preparation/30-days-dsa-bootcamp/day-introduction-to-programming-37651/basics-of-programming-37652", "practice", "Unstop", "DSA (300+ Problems)", "dsa", "30 Days Bootcamp", "practice"),
-  r("dsa-prac-13", "GfG - 3741 Problems Sheet", "https://www.geeksforgeeks.org/explore?page=2&sortBy=submissions", "practice", "GfG", "DSA (300+ Problems)", "dsa", "30 Days Bootcamp", "practice"),
-  r("dsa-prac-14", "TUF - 190 Problems Sheet", "https://takeuforward.org/dsa/strivers-sde-sheet-top-coding-interview-problems", "practice", "TUF", "DSA (300+ Problems)", "dsa", "30 Days Bootcamp", "practice"),
-  r("dsa-prac-15", "Python DSA Course with AI", "https://unstop.com/courses/python/python-dsa", "course", "Unstop", "DSA (300+ Problems)", "dsa", "Python Core & DSA with AI", "practice"),
-  r("dsa-prac-16", "Python Basics with AI", "https://unstop.com/courses/python/python-basics", "course", "Unstop", "DSA (300+ Problems)", "dsa", "Python Core & DSA with AI", "practice"),
-  r("dsa-prac-17", "Intermediate Python with AI", "https://unstop.com/courses/python/intermediate-coding-in-python-with-ai", "course", "Unstop", "DSA (300+ Problems)", "dsa", "Python Core & DSA with AI", "practice"),
-  r("dsa-prac-18", "Ultimate Python Guide with AI", "https://unstop.com/courses/python/ultimate-python-guide", "course", "Unstop", "DSA (300+ Problems)", "dsa", "Python Core & DSA with AI", "practice"),
 
   // ═══════════════════ System Design ═══════════════════
   // Videos

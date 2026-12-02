@@ -33,12 +33,19 @@ function getYoutubeThumb(url) {
 
 const videoGroups = [
   {
-    label: "Python for Data Science",
+    label: "Data Science",
     icon: "🐍",
     color: "from-yellow-500 to-amber-600",
     items: [
-      { title: "Python for Data Science — freeCodeCamp", url: "https://www.youtube.com/watch?v=LHBE6Q9XlzI", desc: "Complete Python for Data Science course — NumPy, Pandas, Matplotlib, Seaborn and real-world projects" },
-      { title: "Data Analysis with Python — freeCodeCamp", url: "https://www.youtube.com/watch?v=r-uOLxNrNk8", desc: "Full data analysis course — cleaning, exploration, visualization and insights with Pandas and Python" },
+      { title: "Data Science Full Course 2026 — Intellipaat", url: "https://www.youtube.com/live/JPMjElMQQqk?si=mjaIlXUjskJfNDMC", desc: "Complete data science course for beginners — Python, statistics, data analysis, machine learning and end-to-end data science workflow", thumb: "https://i.ytimg.com/vi/JPMjElMQQqk/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Data Analytics",
+    icon: "📊",
+    color: "from-emerald-500 to-teal-600",
+    items: [
+      { title: "Data Analytics with Projects", url: "https://youtube.com/playlist?list=PLjVLYmrlmjGdRs1sGqRrTE-EMraLclJga&si=UXU46Kk29nPdzNZE", desc: "Hands-on data analytics course with real-world projects — data cleaning, analysis, visualization and end-to-end reporting", isPlaylist: true, thumb: "https://i.ytimg.com/vi/VaSjiJMrq24/maxresdefault.jpg" },
     ],
   },
   {
@@ -46,26 +53,7 @@ const videoGroups = [
     icon: "🗄",
     color: "from-blue-500 to-cyan-600",
     items: [
-      { title: "SQL for Data Science — Mode Analytics", url: "https://mode.com/sql-tutorial/", desc: "Complete SQL tutorial for data analysis — queries, joins, aggregations, window functions and subqueries", isPlaylist: true },
-      { title: "SQL Full Course — Programming with Mosh", url: "https://www.youtube.com/watch?v=7S_tz1z_5bA", desc: "SQL tutorial for beginners — SELECT, WHERE, JOINs, GROUP BY, indexes and database design basics" },
-    ],
-  },
-  {
-    label: "EDA & Data Visualization",
-    icon: "📊",
-    color: "from-emerald-500 to-teal-600",
-    items: [
-      { title: "Data Visualization with Python — freeCodeCamp", url: "https://www.youtube.com/watch?v=3Xc3CA655Y4", desc: "Complete data visualization course — Matplotlib, Seaborn, Plotly and dashboard creation with Python" },
-      { title: "Exploratory Data Analysis — Ken Jee", url: "https://www.youtube.com/playlist?list=PL2zq7klxX5ASFejJj80ob9ZAnBHdz5O1t", desc: "EDA workflow from scratch — data cleaning, feature engineering, visualization and storytelling with data", isPlaylist: true },
-    ],
-  },
-  {
-    label: "Machine Learning for Data Science",
-    icon: "🤖",
-    color: "from-violet-500 to-purple-600",
-    items: [
-      { title: "Machine Learning — Andrew Ng (Stanford CS229)", url: "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU", desc: "Andrew Ng's legendary ML course — regression, classification, SVMs, clustering and neural networks", isPlaylist: true },
-      { title: "ML for Data Science — StatQuest Playlist", url: "https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF", desc: "Every ML algorithm explained visually — regression, trees, ensembles, PCA, SVMs and more", isPlaylist: true },
+      { title: "SQL Full Course — Programming with Mosh", url: "https://youtu.be/yE6tIle64tU?si=m2ZQCrRaG_f8Im-I", desc: "SQL tutorial for beginners — SELECT, WHERE, JOINs, GROUP BY, indexes and database design basics", thumb: "https://i.ytimg.com/vi/yE6tIle64tU/maxresdefault.jpg" },
     ],
   },
   {
@@ -73,7 +61,6 @@ const videoGroups = [
     icon: "📈",
     color: "from-orange-500 to-red-600",
     items: [
-      { title: "Power BI Full Course — freeCodeCamp", url: "https://youtu.be/PSNXoAs2FtQ?si=9bO7PG1CHaA845Y9", desc: "Complete Power BI course — data modeling, DAX, dashboards and end-to-end business intelligence projects" },
       {
         title: "Power BI Full Course in 6 Hours | Learn Power BI for Beginners with Project (2025 Edition)",
         url: "https://youtu.be/bQ-HTp-tx40?si=XvgUt2nVUAT8xzd1",
@@ -178,7 +165,7 @@ function DSVideosPage() {
 
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = video.thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

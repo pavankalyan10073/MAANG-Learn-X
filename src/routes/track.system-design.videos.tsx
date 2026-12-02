@@ -33,26 +33,43 @@ function getYoutubeThumb(url) {
 
 const videoGroups = [
   {
-    label: "System Design Playlist",
+    label: "System Design — Best Full Course (2026)",
     icon: "🎬",
+    color: "from-pink-500 to-rose-600",
+    items: [
+      { title: "The Best Course On System Design in 2026", url: "https://youtube.com/playlist?list=PLCy4-Mb2upaQ&si=C1MoM-w91z4Dhw2x", desc: "The best full system design course — fundamentals to advanced, real-world case studies, scalability, distributed systems and interview preparation", isPlaylist: true, thumb: "https://i.ytimg.com/vi/RNa0Lx4nu80/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "System Design — LLD Full Course",
+    icon: "🏗️",
+    color: "from-emerald-500 to-teal-600",
+    items: [
+      { title: "System Design — LLD Full Course", url: "https://youtube.com/playlist?list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT&si=2TmpdGizAcM_bDQA", desc: "Complete low-level design (LLD) course — object-oriented design, SOLID principles, design patterns, class diagrams and building maintainable systems", isPlaylist: true, thumb: "https://i.ytimg.com/vi/AK0hu0Zxua4/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "System Design — HLD Full Course",
+    icon: "🌐",
+    color: "from-violet-500 to-purple-600",
+    items: [
+      { title: "System Design — HLD Full Course", url: "https://youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&si=7a96MFenJs3g2jC1", desc: "Complete high-level design (HLD) course — scalability, caching, load balancing, sharding, consistency, CAP theorem, microservices and real-world architecture", isPlaylist: true, thumb: "https://i.ytimg.com/vi/SqcXvc3ZmRU/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Bonus — Fundamentals for Understanding",
+    icon: "🧩",
     color: "from-blue-500 to-cyan-600",
     items: [
-      { title: "System Design Playlist — TUF", url: "https://takeuforward.org/system-design/complete-system-design-roadmap-with-videos-for-sdes", desc: "Complete System Design Roadmap with Videos for SDEs" },
-      { title: "System Design Playlist — Gaurav Sen", url: "https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX", desc: "Complete system design concepts — scalability, caching, load balancing, distributed systems and more", isPlaylist: true },
-      {
-        title: "System Design — Gate Smashers",
-        url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHanm1nA5_fMwbx5dCNFkDX&si=F9Qd2UW_EDyAZK06",
-        desc: "Complete System Design course covering scalability, distributed systems, load balancing, caching, database sharding, consistency, CAP theorem, microservices and real-world system architecture",
-        isPlaylist: true,
-      },
+      { title: "System Design Fundamentals — Gate Smashers", url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHanm1nA5_fMwbx5dCNFkDX&si=AQbh2EjCMNbCJPMl", desc: "Complete system design fundamentals — scalability, distributed systems, load balancing, caching, database sharding, consistency, CAP theorem, microservices and real-world architecture", isPlaylist: true, thumb: "https://i.ytimg.com/vi/B3Vxj1VT9-g/maxresdefault.jpg" },
     ],
   },
 ];
 
 const stats = [
-  { icon: FilmIcon, value: "2", label: "Playlist" },
-  { icon: ClockIcon, value: "10+", label: "Hours" },
-  { icon: SparklesIcon, value: "2", label: "Educator" },
+  { icon: FilmIcon, value: "4", label: "Courses" },
+  { icon: ClockIcon, value: "40+", label: "Hours" },
+  { icon: SparklesIcon, value: "4", label: "Sections" },
 ];
 
 function PlaylistThumb({ group }) {
@@ -142,7 +159,7 @@ function SDVideosPage() {
 
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = video.thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

@@ -7,6 +7,7 @@ import {
   GraduationCapIcon, BriefcaseIcon, SparklesIcon, Code2Icon,
   ArrowRightIcon, LayersIcon, ExternalLinkIcon,
 } from "@/components/icons";
+import { RoleRoadmap3D } from "@/data/role-roadmaps-3d";
 
 export const Route = createFileRoute("/roadmap/ai-engineer")({
   head: () => ({
@@ -181,6 +182,8 @@ function AIEngineerRoadmapPage() {
           ))}
         </div>
       </section>
+
+      <RoleRoadmap3D slug="ai-engineer" />
 
       <div className="space-y-8">
         {phases.map((phase) => (

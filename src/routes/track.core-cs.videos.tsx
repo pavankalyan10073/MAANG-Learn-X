@@ -50,9 +50,6 @@ const videoGroups = [
       { title: "DBMS Full Course — Neso Academy (Playlist 1)", url: "https://youtube.com/playlist?list=PLBlnK6fEyqRiyryTrbKHX1Sh9luYI0dhX&si=LhlqUYjJLxEmV7T2", desc: "Complete DBMS course — ER model, relational algebra, normalization, transactions, indexing and SQL", isPlaylist: true },
       { title: "DBMS — Gate Smashers (Playlist 2)", url: "https://youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y&si=yoKwxSrxxzl5SkzR", desc: "DBMS lectures covering schema design, keys, anomalies, ACID properties, B/B+ trees and file structures", isPlaylist: true },
       { title: "SQL Full Course — Apna College", url: "https://youtu.be/hlGoQC332VM?si=MR_QOiKUaf0TZ-wi", desc: "Complete SQL course from basics to advanced — queries, joins, subqueries, normalization and real-world projects", isPlaylist: false },
-      { title: "SQL Z-H Course — Kaarthik For U", url: "https://youtu.be/A9SavjIHNPo?si=eULgV6X6hYfoQgEx", desc: "Complete SQL course from basics to advanced ", isPlaylist: false },
-      { title: "SQL Mastery: Basics to Advanced — Priya Bhatia", url: "https://youtube.com/playlist?list=PLcz9-JSejut-noXS7zEyDx34IJ46zGJaj&si=HI2e2oaFvlsN61tp", desc: "SQL mastery playlist — from fundamentals to advanced queries, optimization and interview preparation", isPlaylist: true },
-      { title: "SQL Full Course — Gate Smashers (Playlist)", url: "https://youtube.com/playlist?list=PLxCzCOWd7aiFbom4rYyl5qROgqYuCuAPD&si=Lafj832THv86PoFr", desc: "SQL mastery playlist — from Gate Smasher", isPlaylist: true },
     ],
   },
   {
@@ -60,8 +57,8 @@ const videoGroups = [
     icon: "🌐",
     color: "from-green-500 to-emerald-600",
     items: [
-      { title: "Computer Networks — Neso Academy (Playlist 1)", url: "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx", desc: "Complete CN course — OSI model, TCP/UDP, IPv4/IPv6, routing, congestion control, Ethernet and application layer protocols", isPlaylist: true },
-      { title: "Computer Networks — Gate Smashers (Playlist 2)", url: "https://youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_&si=YZoHPW765YmfjZZK", desc: "In-depth networking lectures — data link layer, error/flow control, transport layer policies and network security", isPlaylist: true },
+      { title: "Computer Networks — Neso Academy (Playlist 1)", url: "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx", desc: "Complete CN course — OSI model, TCP/UDP, IPv4/IPv6, routing, congestion control, Ethernet and application layer protocols", isPlaylist: true, thumb: "https://i.ytimg.com/vi/VwN91x5i25g/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA-4CM_labAgAgPFTx3OXPze74CmQ" },
+      { title: "Computer Networks — Gate Smashers (Playlist 2)", url: "https://youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_&si=YZoHPW765YmfjZZK", desc: "In-depth networking lectures — data link layer, error/flow control, transport layer policies and network security", isPlaylist: true, thumb: "https://i.ytimg.com/vi/JFF2vJaN0Cw/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAW1tvQ7ta2_jnNIBNXWaWm5tH_Vg" },
     ],
   },
   {
@@ -69,7 +66,7 @@ const videoGroups = [
     icon: "🧩",
     color: "from-purple-500 to-violet-600",
     items: [
-      { title: "OOPs using Python — Full Playlist", url: "https://youtube.com/playlist?list=PLJFpQTFWrkezwmVyQfK22_jycf9zYqGbY&si=f1ABrZxmrTCm6iCK", desc: "Complete OOPs in Python — objects, classes, inheritance, polymorphism, abstraction, encapsulation and exception handling", isPlaylist: true },
+      { title: "OOPs using Python — Full Playlist", url: "https://youtube.com/playlist?list=PLJFpQTFWrkezwmVyQfK22_jycf9zYqGbY&si=f1ABrZxmrTCm6iCK", desc: "Complete OOPs in Python — objects, classes, inheritance, polymorphism, abstraction, encapsulation and exception handling", isPlaylist: true, thumb: "https://i.ytimg.com/vi/Ic7ZBKqkS1E/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBFP3Z_MCIRykqCDeAKcE7AWGJFcg" },
     ],
   },
 
@@ -83,6 +80,7 @@ const videoGroups = [
       url: "https://youtube.com/playlist?list=PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i&si=r2Y7alMsf-dDc83T",
       desc: "Complete Theory of Computation covering finite automata, regular languages, CFGs, PDA, Turing machines, decidability, computability and complexity basics",
       isPlaylist: true,
+      thumb: "https://i.ytimg.com/vi/XslI8h7cGDs/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC5AiDzTP66_YICxUlnE8ZBJrZjww",
     },
   ],
 },
@@ -97,6 +95,7 @@ const videoGroups = [
       url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX&si=sanV9UzV8NxaWPZ_",
       desc: "Complete Computer Organization and Architecture covering CPU design, instruction sets, memory hierarchy, pipelining, cache memory, I/O organization and performance",
       isPlaylist: true,
+      thumb: "https://i.ytimg.com/vi/L9X7XXfHYdU/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA9dRLEyE87M14I_-kKh-TIiAGhGw",
     },
   ],
 },
@@ -111,6 +110,7 @@ const videoGroups = [
       url: "https://youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2&si=6ay2-n_rx2A8-04X",
       desc: "Complete Software Engineering covering SDLC, software models, requirements engineering, design, testing, maintenance, project management and quality assurance",
       isPlaylist: true,
+      thumb: "https://i.ytimg.com/vi/uJpQlyT_CK4/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAsv7lHthYTJP3zY2ZYvvJVDoLEqQ",
     },
   ],
 },
@@ -210,7 +210,7 @@ function CoreCSVideosPage() {
 
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = video.thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

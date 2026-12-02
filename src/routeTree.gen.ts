@@ -11,7 +11,9 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as WishlistRouteImport } from './routes/wishlist'
 import { Route as TutorRouteImport } from './routes/tutor'
+import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as RoadmapsRouteImport } from './routes/roadmaps'
+import { Route as MyProgressRouteImport } from './routes/my-progress'
 import { Route as MentorsRouteImport } from './routes/mentors'
 import { Route as InternshipsRouteImport } from './routes/internships'
 import { Route as CommunityRouteImport } from './routes/community'
@@ -67,9 +69,19 @@ const TutorRoute = TutorRouteImport.update({
   path: '/tutor',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RoadmapsRoute = RoadmapsRouteImport.update({
   id: '/roadmaps',
   path: '/roadmaps',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MyProgressRoute = MyProgressRouteImport.update({
+  id: '/my-progress',
+  path: '/my-progress',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MentorsRoute = MentorsRouteImport.update({
@@ -306,7 +318,9 @@ export interface FileRoutesByFullPath {
   '/community': typeof CommunityRoute
   '/internships': typeof InternshipsRoute
   '/mentors': typeof MentorsRoute
+  '/my-progress': typeof MyProgressRoute
   '/roadmaps': typeof RoadmapsRoute
+  '/settings': typeof SettingsRoute
   '/tutor': typeof TutorRoute
   '/wishlist': typeof WishlistRoute
   '/roadmap/ai-engineer': typeof RoadmapAiEngineerRoute
@@ -355,7 +369,9 @@ export interface FileRoutesByTo {
   '/community': typeof CommunityRoute
   '/internships': typeof InternshipsRoute
   '/mentors': typeof MentorsRoute
+  '/my-progress': typeof MyProgressRoute
   '/roadmaps': typeof RoadmapsRoute
+  '/settings': typeof SettingsRoute
   '/tutor': typeof TutorRoute
   '/wishlist': typeof WishlistRoute
   '/roadmap/ai-engineer': typeof RoadmapAiEngineerRoute
@@ -405,7 +421,9 @@ export interface FileRoutesById {
   '/community': typeof CommunityRoute
   '/internships': typeof InternshipsRoute
   '/mentors': typeof MentorsRoute
+  '/my-progress': typeof MyProgressRoute
   '/roadmaps': typeof RoadmapsRoute
+  '/settings': typeof SettingsRoute
   '/tutor': typeof TutorRoute
   '/wishlist': typeof WishlistRoute
   '/roadmap/ai-engineer': typeof RoadmapAiEngineerRoute
@@ -456,7 +474,9 @@ export interface FileRouteTypes {
     | '/community'
     | '/internships'
     | '/mentors'
+    | '/my-progress'
     | '/roadmaps'
+    | '/settings'
     | '/tutor'
     | '/wishlist'
     | '/roadmap/ai-engineer'
@@ -505,7 +525,9 @@ export interface FileRouteTypes {
     | '/community'
     | '/internships'
     | '/mentors'
+    | '/my-progress'
     | '/roadmaps'
+    | '/settings'
     | '/tutor'
     | '/wishlist'
     | '/roadmap/ai-engineer'
@@ -554,7 +576,9 @@ export interface FileRouteTypes {
     | '/community'
     | '/internships'
     | '/mentors'
+    | '/my-progress'
     | '/roadmaps'
+    | '/settings'
     | '/tutor'
     | '/wishlist'
     | '/roadmap/ai-engineer'
@@ -604,7 +628,9 @@ export interface RootRouteChildren {
   CommunityRoute: typeof CommunityRoute
   InternshipsRoute: typeof InternshipsRoute
   MentorsRoute: typeof MentorsRoute
+  MyProgressRoute: typeof MyProgressRoute
   RoadmapsRoute: typeof RoadmapsRoute
+  SettingsRoute: typeof SettingsRoute
   TutorRoute: typeof TutorRoute
   WishlistRoute: typeof WishlistRoute
   RoadmapAiEngineerRoute: typeof RoadmapAiEngineerRoute
@@ -664,11 +690,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TutorRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/roadmaps': {
       id: '/roadmaps'
       path: '/roadmaps'
       fullPath: '/roadmaps'
       preLoaderRoute: typeof RoadmapsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/my-progress': {
+      id: '/my-progress'
+      path: '/my-progress'
+      fullPath: '/my-progress'
+      preLoaderRoute: typeof MyProgressRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mentors': {
@@ -988,7 +1028,9 @@ const rootRouteChildren: RootRouteChildren = {
   CommunityRoute: CommunityRoute,
   InternshipsRoute: InternshipsRoute,
   MentorsRoute: MentorsRoute,
+  MyProgressRoute: MyProgressRoute,
   RoadmapsRoute: RoadmapsRoute,
+  SettingsRoute: SettingsRoute,
   TutorRoute: TutorRoute,
   WishlistRoute: WishlistRoute,
   RoadmapAiEngineerRoute: RoadmapAiEngineerRoute,

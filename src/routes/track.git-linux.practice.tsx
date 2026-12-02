@@ -48,7 +48,6 @@ const practiceGroups = [
     gradient: "from-green-500/20 via-emerald-500/10 to-transparent",
     thumbBg: "from-blue-600 to-indigo-700",
     items: [
-      { title: "Master Git Today Course with AI", url: "https://unstop.com/courses/software-tools/master-git-today", tag: "Course", desc: "AI-powered interactive Git course — commit, branch, merge, rebase and collaborate with personalized practice", stars: 4, gradient: "from-yellow-500/20 via-amber-500/10 to-transparent", thumbBg: "from-yellow-600 to-amber-700", thumbEmoji: "🤖" },
       { title: "GitHub Workflow Mastery with AI", url: "https://unstop.com/courses/software-tools/github-workflow-mastery", tag: "Course", desc: "Master GitHub workflows — PRs, CI/CD, code review, Actions and team collaboration with AI support", stars: 4, gradient: "from-blue-500/20 via-indigo-500/10 to-transparent", thumbBg: "from-blue-600 to-indigo-700", thumbEmoji: "⚡" },
     ],
   },

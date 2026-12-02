@@ -33,59 +33,99 @@ function getYoutubeThumb(url) {
 
 const videoGroups = [
   {
-  label: "Artificial Intelligence",
-  icon: "🤖",
-  gradient: "from-purple-500/20 via-pink-500/10 to-transparent",
-  thumbBg: "from-purple-600 to-pink-700",
-  items: [
-    {
-      title: "Artificial Intelligence — Complete Playlist (Gate Smashers)",
-      url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI&si=5APTJ9L8WypDc9sp",
-      tag: "Playlist",
-      desc: "Complete Artificial Intelligence course covering intelligent agents, problem-solving, search algorithms, knowledge representation, reasoning, planning, expert systems, machine learning basics and AI applications",
-      thumbIcon: "🤖",
-    },
-  ],
-},
+    label: "Python for AI/ML",
+    icon: "🐍",
+    color: "from-yellow-500 to-amber-600",
+    items: [
+      {
+        title: "Python for AI/ML — Complete Playlist",
+        url: "https://youtube.com/playlist?list=PLTV_nsuD2lf7JOwZdSWuup-YO0AUaDQti&si=5PWB_I1Od2lFXR_9",
+        desc: "Complete Python course for AI/ML foundations — syntax, data structures and practical programming",
+        isPlaylist: true,
+        thumb: "https://i.ytimg.com/vi/s5MJpRBQLgo/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD84FGBoOJhjdsqJSDdj2gkRAsfTg",
+      },
+    ],
+  },
+  {
+    label: "Git, GitHub & Linux",
+    icon: "🛠️",
+    color: "from-emerald-500 to-teal-600",
+    items: [
+      {
+        title: "Git & GitHub Full Course",
+        url: "https://youtu.be/AB3J8ufDYHQ?si=Bf5Q965Zp_qTD2pE",
+        desc: "Complete Git & GitHub course — version control, branching, collaboration and workflows",
+        thumb: "https://i.ytimg.com/vi/AB3J8ufDYHQ/maxresdefault.jpg",
+      },
+      {
+        title: "Linux Full Course",
+        url: "https://youtu.be/ldgl9Bd3lLg?si=3elaJRFUnQrtR5wn",
+        desc: "Complete Linux course — CLI, shell commands, permissions and system administration",
+        thumb: "https://i.ytimg.com/vi/ldgl9Bd3lLg/maxresdefault.jpg",
+      },
+    ],
+  },
+  {
+    label: "Artificial Intelligence",
+    icon: "🤖",
+    color: "from-purple-500 to-pink-600",
+    items: [
+      {
+        title: "Artificial Intelligence — Complete Playlist (Gate Smashers)",
+        url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI&si=5APTJ9L8WypDc9sp",
+        desc: "Complete Artificial Intelligence course covering intelligent agents, problem-solving, search algorithms, knowledge representation, reasoning, planning, expert systems, machine learning basics and AI applications",
+        isPlaylist: true,
+        thumb: "https://i.ytimg.com/vi/uB3i-qV6VdM/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCLN8GPAO-Ks0snXt6jCmTAeuDcIg",
+      },
+    ],
+  },
   
   {
     label: "Machine Learning — Fundamentals",
     icon: "🤖",
     color: "from-blue-500 to-cyan-600",
     items: [
-      { title: "Machine Learning Tutorial Python — codebasics", url: "https://youtube.com/playlist?list=PLeo1K3hjS3uvCeTYTeyfe0-rN5r8zn9rw&si=BHNFdebkN9ll7Tzh", desc: "Complete ML tutorial in Python — regression, classification, clustering, SVM, decision trees, random forests and model evaluation", isPlaylist: true },
-      { title: "Machine Learning Course for Beginners", url: "https://youtu.be/NWONeJKn6kc?si=qDHqG1efdN3pXoHS", desc: "Full ML course from scratch — supervised and unsupervised learning, feature engineering, model selection and evaluation metrics", isPlaylist: false },
-      { title: "StatQuest with Josh Starmer — ML Playlist", url: "https://www.youtube.com/@statquest", desc: "StatQuest ML series — clear explanations of linear regression, logistic regression, decision trees, SVM, PCA and neural networks", isPlaylist: true },
-      { title: "Intro to Machine Learning — Kaggle", url: "https://www.kaggle.com/learn/intro-to-machine-learning", desc: "Hands-on ML course — decision trees, random forests, model validation and submitting to Kaggle competitions", isPlaylist: false },
-      {
-        title: "Machine Learning — Complete Playlist (Gate Smashers)",
-        url: "https://youtube.com/playlist?list=PLxCzCOWd7aiEXg5BV10k9THtjnS48yI-T&si=dcomninURS3mFBmT",
-        desc: "Comprehensive Machine Learning playlist covering supervised learning, unsupervised learning, regression, classification, clustering, dimensionality reduction and model evaluation techniques",
-        isPlaylist: true,
-      },
       {
         title: "100 Days of Machine Learning — CampusX",
         url: "https://youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH&si=x7-ATIz0WRYIiDMs",
         desc: "Structured ML roadmap with daily lessons covering statistics, machine learning algorithms, feature engineering, model building, deployment and interview preparation",
         isPlaylist: true,
+        thumb: "https://i.ytimg.com/vi/ZftI2fEz0Fw/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBDpobQpV3MhuBNr68iMB1yaRrqIA",
       },
     ],
   },
   {
-    label: "Deep Learning & Neural Networks",
+    label: "FastAPI for Machine Learning",
+    icon: "🚀",
+    color: "from-teal-500 to-cyan-600",
+    items: [
+      { title: "FastAPI for Machine Learning — CampusX", url: "https://youtube.com/playlist?list=PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ&si=bi-89L5jW7Phmzfp", desc: "Learn to deploy machine learning models with FastAPI — building REST APIs, request/response handling, model serving, containerization and production deployment", isPlaylist: true, thumb: "https://i.ytimg.com/vi/WJKsPchji0Q/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Deep Learning",
     icon: "🧠",
     color: "from-purple-500 to-violet-600",
     items: [
-      { title: "Neural Networks Zero to Hero — Andrej Karpathy", url: "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ", desc: "Complete neural networks course — backpropagation, transformers, GPT and building language models from scratch", isPlaylist: true },
-      { title: "DeepLearning.AI TensorFlow in Practice", url: "https://www.coursera.org/specializations/tensorflow-in-practice", desc: "TensorFlow specialization — CNNs, NLP, time series, transfer learning and production deployment with TensorFlow", isPlaylist: false },
-      { title: "Practical Deep Learning for Coders — fast.ai", url: "https://course.fast.ai/", desc: "Free practical deep learning — computer vision, NLP, tabular data and collaborative filtering with PyTorch", isPlaylist: false },
-      { title: "PyTorch Tutorials — Official", url: "https://pytorch.org/tutorials/", desc: "Official PyTorch tutorials — tensors, autograd, CNNs, RNNs, transfer learning and distributed training", isPlaylist: false },
-      {
-        title: "Deep Learning (ANN, CNN, RNN, Transformers) — Gate Smashers",
-        url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHQ9Qyo70JCTkTxczPnVC6s&si=lSY6Fre1xAQVmjKp",
-        desc: "Complete Deep Learning course covering Artificial Neural Networks (ANN), Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), LSTM, GRU, Transformers and modern deep learning architectures",
-        isPlaylist: true,
-      },
+      { title: "100 Days of Deep Learning — CampusX", url: "https://youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn&si=ApPjNcilohpDOjMs", desc: "Complete deep learning course — perceptrons, neural networks, backpropagation, CNNs, RNNs, LSTM, GRU, transformers and modern deep learning architectures", isPlaylist: true, thumb: "https://i.ytimg.com/vi/2dH_qjc9mFg/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Neural Networks",
+    icon: "🕸️",
+    color: "from-indigo-500 to-purple-600",
+    items: [
+      { title: "Neural Networks Zero to Hero — Andrej Karpathy", url: "https://youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ&si=u1IwLANMpAIVs1KX", desc: "Complete neural networks course — backpropagation, transformers, GPT and building language models from scratch", isPlaylist: true, thumb: "https://i.ytimg.com/vi/VMj-3S1tku0/maxresdefault.jpg" },
+      { title: "Neural Networks — 3Blue1Brown", url: "https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&si=lMWTQIFPqaFuIH7g", desc: "Visual introduction to neural networks — gradient descent, backpropagation, transformers and attention explained step by step", isPlaylist: true, thumb: "https://i9.ytimg.com/s_p/PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi/landscape_sddefault.jpg?sqp=CJi-qtgGir7X7AMICNGyiNsFEAE=&rs=AOn4CLAC9SRjbesb7yHqoaK9FAE-04JlEA&v=1533155665" },
+    ],
+  },
+  {
+    label: "Transformers",
+    icon: "⚡",
+    color: "from-cyan-500 to-blue-600",
+    items: [
+      { title: "Transformers Explained — Simple Explanation (codebasics)", url: "https://youtu.be/ZhAz268Hdpw?si=o7WdRqJPTshqAMRh", desc: "Intuitive introduction to transformers — embeddings, attention, encoder-decoder, positional encoding and multi-head attention", isPlaylist: false, thumb: "https://i.ytimg.com/vi/ZhAz268Hdpw/maxresdefault.jpg" },
+      { title: "Transformers — CampusX", url: "https://youtube.com/playlist?list=PLkBMe2eZMRQ2VKEtoL0GVUrNzEiXfgj07&si=CpZCf_FiNm919YQH", desc: "Complete transformers course — attention mechanism, self-attention, positional encoding, encoder-decoder architecture and building transformers from scratch", isPlaylist: true, thumb: "https://i.ytimg.com/vi/BjRVS2wTtcA/maxresdefault.jpg" },
     ],
   },
   {
@@ -93,32 +133,79 @@ const videoGroups = [
     icon: "💬",
     color: "from-green-500 to-emerald-600",
     items: [
-      { title: "NLP Tutorial Python — codebasics", url: "https://youtube.com/playlist?list=PLeo1K3hjS3uuvuAXhYjV2lMEShq2UYSwX&si=vmHd0gJu6ARcI-CN", desc: "Complete NLP tutorial — tokenization, stemming, lemmatization, bag of words, TF-IDF, word2vec and text classification", isPlaylist: true },
-      { title: "The Illustrated Transformer — Jay Alammar", url: "https://jalammar.github.io/illustrated-transformer/", desc: "Visual guide to the Transformer architecture — attention, self-attention, multi-head attention and positional encoding", isPlaylist: false },
-      { title: "RAG from Scratch — LangChain", url: "https://www.youtube.com/playlist?list=PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x", desc: "Build RAG systems from scratch — document loading, chunking, embeddings, vector stores, retrieval and generation", isPlaylist: true },
+      { title: "NLP Tutorial Python — codebasics", url: "https://youtube.com/playlist?list=PLeo1K3hjS3uuvuAXhYjV2lMEShq2UYSwX&si=vmHd0gJu6ARcI-CN", desc: "Complete NLP tutorial — tokenization, stemming, lemmatization, bag of words, TF-IDF, word2vec and text classification", isPlaylist: true, thumb: "https://i.ytimg.com/vi/R-AG4-qZs1A/maxresdefault.jpg" },
     ],
   },
   {
-    label: "Generative AI & Large Language Models (LLMs)",
+    label: "Prompt Engineering",
+    icon: "🎯",
+    color: "from-lime-500 to-green-600",
+    items: [
+      { title: "Prompt Engineering Full Course — From Beginner to Pro (The iScale)", url: "https://youtu.be/YhRfgYH_AoU?si=5TJJsNjkhghPfL4P", desc: "Complete prompt engineering course — LLM basics, tokens, context window, zero-shot and few-shot prompting, chain-of-thought, structured prompting and real-world use cases", isPlaylist: false, thumb: "https://i.ytimg.com/vi/YhRfgYH_AoU/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Retrieval-Augmented Generation (RAG)",
+    icon: "📚",
+    color: "from-teal-500 to-green-600",
+    items: [
+      { title: "RAG — CampusX", url: "https://youtube.com/playlist?list=PLKnIA16_Rmva0dRLWEHLznSHKbFD_RJfX&si=5Tsez8fzDKoGuq4g", desc: "Complete RAG course — document loading, chunking, embeddings, vector stores, retrieval and generation", isPlaylist: true, thumb: "https://i.ytimg.com/vi/X0btK9X0Xnk/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Langchain Course",
     icon: "✨",
     color: "from-orange-500 to-red-600",
     items: [
-      { title: "Generative AI from Basic to Advance — Sunny Savita", url: "https://youtube.com/playlist?list=PLQxDHpeGU14AIu52l2OlIJs9z94yTFR_t&si=DRTpF9iFTJMwS0e9", desc: "Complete generative AI course — LLMs, prompt engineering, fine-tuning, RAG, LangChain, Hugging Face and production deployment", isPlaylist: true },
-      { title: "Artificial Intelligence Full Course (2025) — Intellipaat", url: "https://youtu.be/9tbaiFIm0HU?si=sRYAQ4PoA-_qRXD1", desc: "Full AI course — search algorithms, knowledge representation, machine learning, neural networks, computer vision and NLP", isPlaylist: false },
-      { title: "Generative AI Full Course — Gemini, OpenAI, Llama, LangChain", url: "https://youtu.be/mEsleV16qdo?si=Jo4Xwj51hVio_aat", desc: "Comprehensive generative AI course — Gemini Pro, OpenAI API, Llama, LangChain, Pinecone, vector databases and real-world projects", isPlaylist: false },
       { title: "LangChain Crash Course — Tutorial", url: "https://youtu.be/3ZApYgVgvRo?si=daGZozEKvfhhitDP", desc: "LangChain crash course — chains, agents, memory, document loaders, vector stores and building AI-powered applications", isPlaylist: false },
-      { title: "Complete RAG Crash Course With LangChain In 2 Hours", url: "https://youtu.be/o126p1QN_RI?si=eaWKai_J5AdvMV-_", desc: "End-to-end RAG system — document ingestion, embedding, vector database, retrieval, prompt engineering and response generation", isPlaylist: false },
     ],
   },
   {
-    label: "AI Certifications & Structured Paths",
-    icon: "🎓",
-    color: "from-pink-500 to-rose-600",
+    label: "LangGraph",
+    icon: "🕸️",
+    color: "from-sky-500 to-indigo-600",
     items: [
-      { title: "Machine Learning by Andrew Ng — Coursera (Free Audit)", url: "https://www.coursera.org/specializations/machine-learning-introduction", desc: "Andrew Ng's legendary ML course — supervised learning, unsupervised learning, best practices and real-world case studies" },
-      { title: "Deep Learning Specialization — Andrew Ng (Free Audit)", url: "https://www.coursera.org/specializations/deep-learning", desc: "Deep Learning specialization — neural networks, CNNs, RNNs, LSTM, regularization, optimization and ML project strategy" },
-      { title: "Udacity Intro to Machine Learning Nanodegree", url: "https://www.udacity.com/course/intro-to-machine-learning-nanodegree--nd229", desc: "Hands-on ML nanodegree — supervised learning, unsupervised learning, deep learning, model evaluation and deployment" },
-      { title: "Google Cloud Professional ML Engineer Certification", url: "https://cloud.google.com/learn/certification/machine-learning-engineer", desc: "Google Cloud ML certification — framing, architecting, automating, ML pipelines, model monitoring and production ML systems" },
+      { title: "What is LangGraph? Foundations, Components & AI Agent Workflows — Analytics Vidhya", url: "https://youtu.be/9r_WaUEzbdY?si=Yy20y4jgwmzxVzHA", desc: "Introduction to LangGraph — nodes, edges, state and memory, multi-agent orchestration, branching and building stateful LLM workflows", isPlaylist: false, thumb: "https://i.ytimg.com/vi/9r_WaUEzbdY/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Generative AI (Gen AI)",
+    icon: "🎨",
+    color: "from-rose-500 to-orange-600",
+    items: [
+      { title: "Generative AI Roadmap & Guide", url: "https://d502jbuhuh9wk.cloudfront.net/digital_products/64c109e1e4b0926ba3a52d7d/6ab2eae70538ae7e0845b77a/asset/1790110439920/file.pdf", desc: "Comprehensive Generative AI guide — foundations, transformer models, pre-training, fine-tuning, prompt engineering, agents and LLM Ops", isPlaylist: false, thumb: "https://i.ytimg.com/vi/pSVk-5WemQ0/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Agentic AI",
+    icon: "🛠️",
+    color: "from-violet-500 to-fuchsia-600",
+    items: [
+      { title: "Agentic AI using LangGraph — CampusX", url: "https://youtube.com/playlist?list=PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL&si=8fS2vozBKNx2e79d", desc: "Complete Agentic AI course — building AI agents with LangGraph, tools, memory, multi-agent systems and orchestration", isPlaylist: true, thumb: "https://i.ytimg.com/vi/yC36gN-rqjo/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "Model Context Protocol (MCP)",
+    icon: "🔌",
+    color: "from-amber-500 to-yellow-600",
+    items: [
+      { title: "Model Context Protocol (MCP) — CampusX", url: "https://youtube.com/playlist?list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0&si=mXYZQW188EVxNsFn", desc: "Complete Model Context Protocol course — MCP servers, tools, resources, clients and connecting AI models to external data and systems", isPlaylist: true, thumb: "https://i.ytimg.com/vi/3_TN1i3MTEU/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "LLM Evaluation",
+    icon: "📊",
+    color: "from-emerald-500 to-teal-600",
+    items: [
+      { title: "LLM Evaluation — CampusX", url: "https://youtube.com/playlist?list=PLEneLIDJFpcA&si=YH23af3W0cBgzWgy", desc: "Complete LLM evaluation course — benchmarks, RAG and agent evaluation, golden datasets, custom rubrics, safety and operational metrics", isPlaylist: true, thumb: "https://i.ytimg.com/vi/6W92_t9FveA/maxresdefault.jpg" },
+    ],
+  },
+  {
+    label: "LLMOps",
+    icon: "🚀",
+    color: "from-blue-500 to-indigo-600",
+    items: [
+      { title: "LLMOps Course: Build, Deploy & Scale RAG AI Systems", url: "https://youtube.com/playlist?list=PLdKd-j64gDcD0sstrhf1bpHxzvWWQYU9I&si=iCAqCeOg803B9Nj3", desc: "Complete LLMOps course — building, deploying and scaling RAG and LLM systems, LLMOps pipelines, monitoring and production operations", isPlaylist: true, thumb: "https://i.ytimg.com/vi/NuWRAiYnjxw/maxresdefault.jpg" },
     ],
   },
 ];
@@ -211,7 +298,7 @@ function AiMlVideosPage() {
           </div>
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = video.thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

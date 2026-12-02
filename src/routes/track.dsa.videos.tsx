@@ -34,51 +34,38 @@ function getYoutubeThumb(url) {
 const videoGroups = [
   {
     label: "Python",
+    title: "DSA Pattern",
     icon: "🐍",
     color: "from-yellow-500 to-amber-600",
     items: [
-      { title: "DSA Patterns — Part 1 (UNQ Coder)", url: "https://youtube.com/playlist?list=PLi8IAB3zDlPPBbcI_sSqq5lyr_Io7IBZF&si=qHygK1G5Q5QLBNwb", desc: "Python Patterns: Triangle, Pyramid, Star, and More", isPlaylist: true },
-      { title: "DSA Patterns — Part 2 (Padho with Pratyush)", url: "https://youtube.com/playlist?list=PLbJhGqY-mq47k_WLUtzVjmarUm1EuXPj2&si=EDpJTh888UhHEjCv", desc: "DSA Patterns 2025 | Crack FAANG in 3 Months", isPlaylist: true },
-      { title: "DSA Patterns — Part 3", url: "https://youtu.be/pY_upt-U1LU?si=_SodH17UYrDDiKLt", desc: "Pattern-based problem solving approach" },
-      { title: "DSA Patterns — Part 4", url: "https://youtu.be/xzstcj3Cuso?si=EntUR7L7P_YFWauz", desc: "Advanced pattern recognition techniques" },
-      { title: "DSA Patterns — Part 5", url: "https://youtu.be/fX64q6sYom0?si=RrB_3G9_rLDTmsC9", desc: "Mastering complex DSA patterns" },
-      { title: "DSA Patterns — Part 6", url: "https://youtu.be/lsOOs5J8ycw?si=oMWlN6hJJJBJf3PE", desc: "Final pattern mastery for interviews" },
+      { title: "DSA Patterns — Part 2 (Padho with Pratyush)", url: "https://youtube.com/playlist?list=PLbJhGqY-mq47k_WLUtzVjmarUm1EuXPj2&si=N3lY0yeLES_II_D8", desc: "DSA Patterns 2025 | Crack FAANG in 3 Months", isPlaylist: true, thumb: "https://i.ytimg.com/vi/qH2VQY48mg4/maxresdefault.jpg" },
     ],
   },
   {
     label: "Java (Kunal Kushwaha)",
+    title: "DSA Course - Java",
     icon: "☕",
     color: "from-orange-500 to-red-600",
     items: [
-      { title: "DSA Full Course — Kunal Kushwaha", url: "https://youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ", desc: "Complete Java + DSA bootcamp — 200+ videos", isPlaylist: true },
+      { title: "DSA Full Course — Kunal Kushwaha", url: "https://youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ", desc: "Complete Java + DSA bootcamp — 200+ videos", isPlaylist: true, thumb: "https://i.ytimg.com/vi/rZ41y93P2Qo/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCVLdFTYGBOx_XHYIv_sHrVY9shRw" },
     ],
   },
   {
     label: "C++ (Striver)",
+    title: "DSA Course - C++",
     icon: "⚡",
     color: "from-blue-500 to-indigo-600",
     items: [
-      { title: "Striver A2Z DSA Sheet (C++)", url: "https://youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&si=F9IulQP5rbDv2KTI", desc: "Complete A2Z DSA course with C++ implementation", isPlaylist: true },
-      { title: "Recursion (Basics to Advanced) and Backtracking Series", url: "https://youtube.com/playlist?list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9", desc: "Recursion (Basics to Advanced) and Backtracking Series", isPlaylist: true },
+      { title: "Striver A2Z DSA Sheet (C++)", url: "https://youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&si=F9IulQP5rbDv2KTI", desc: "Complete A2Z DSA course with C++ implementation", isPlaylist: true, thumb: "https://i.ytimg.com/vi/0bHoB32fuj0/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBaVe7ndTXmOLmC8Yom2Grzt5dQfg" },
     ],
   },
   {
     label: "Python",
+    title: "DSA Course - Python",
     icon: "🐍",
     color: "from-yellow-500 to-amber-600",
     items: [
-      { title: "DSA Full Course", url: "https://youtube.com/playlist?list=PLhR2IpV1b2FwWwviBHRrR118YAaSlyhTU&si=QsizANlgJrVZg-hJ", desc: "Complete DSA course — from basics to advanced", isPlaylist: true },
-      { title: "Python Full Course (Telugu)", url: "https://youtu.be/SkdrCkyq-pY?si=rQB1wl5_m50xQyAF", desc: "Complete Python Course in Telugu — from basics to advanced" },
-      { title: "Python Full Course & Libraries (Corey Schafer - 150)", url: "https://youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU&si=L8sPCu8oksSi5mvx", desc: "Python Tutorials", isPlaylist: true },
-    ],
-  },
-  {
-    label: "Dynamic Programming",
-    icon: "⚡",
-    color: "from-orange-500 to-red-600",
-    items: [
-      { title: "Dynamic Programming - NeetCode", url: "https://youtube.com/playlist?list=PLot-Xpze53lcvx_tjrr_m2lgD2NsRHlNO&si=wRSL6HVWWLTLAmz5", desc: "Complete Dynamic Programming course — from basics to advanced", isPlaylist: true },
-      { title: "Dynamic Programming Playlist Interview Questions - TUF (57)", url: "https://youtube.com/playlist?list=PLgUwDviBIf0qUlt5H_kiKYaNSqJ81PMMY&si=J2om-jOCass__qOn", desc: "Complete Dynamic Programming course - TUF", isPlaylist: true },
+      { title: "DSA Full Course", url: "https://youtube.com/playlist?list=PLhR2IpV1b2FwWwviBHRrR118YAaSlyhTU&si=QsizANlgJrVZg-hJ", desc: "Complete DSA course — from basics to advanced", isPlaylist: true, thumb: "https://i.ytimg.com/vi/OtYEY2htIjM/sddefault.jpg" },
     ],
   },
 ];
@@ -172,14 +159,14 @@ function DSAVideosPage() {
           <div className="flex items-center gap-3 mb-5">
             <div className="text-2xl">{group.icon}</div>
             <div>
-              <h2 className="text-xl sm:text-2xl font-bold">{group.label} Video Lectures</h2>
+              <h2 className="text-xl sm:text-2xl font-bold">{group.title ?? `${group.label} Video Lectures`}</h2>
               <p className="text-xs text-muted-foreground">{group.items.length} {group.items.length === 1 ? "course" : "courses"}</p>
             </div>
           </div>
 
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = video.thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

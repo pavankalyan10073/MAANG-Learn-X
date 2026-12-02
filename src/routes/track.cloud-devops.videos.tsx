@@ -37,7 +37,6 @@ const videoGroups = [
     icon: "🚀",
     color: "from-blue-500 to-cyan-600",
     items: [
-      { title: "DevOps Full Course (2025) — Intellipaat", url: "https://youtu.be/4m9j6hlbf4g?si=JH6G4h6uPNJiYDB0", desc: "Complete DevOps course 2025 — Docker, Kubernetes, Jenkins, Ansible, Terraform, CI/CD and more", isPlaylist: false },
       { title: "DevOps Full Course FREE — Intellipaat", url: "https://youtu.be/saWZQr0RMpw?si=_0q9OwMLKZPzOUcl", desc: "Free DevOps full course covering all essential tools and concepts for beginners to advanced", isPlaylist: false },
     ],
   },
@@ -46,19 +45,13 @@ const videoGroups = [
     icon: "☁️",
     color: "from-orange-500 to-amber-600",
     items: [
-      {
-        title: "Cloud Computing (Complete Course) — Gate Smashers",
-        url: "https://youtube.com/playlist?list=PLxCzCOWd7aiHRHVUtR-O52MsrdUSrzuy4&si=ZstZtIEvinagLgOf",
-        desc: "Complete Cloud Computing course covering cloud fundamentals, service models (IaaS, PaaS, SaaS), virtualization, cloud architecture, deployment models, security, distributed computing and cloud platforms",
-        isPlaylist: true,
-      },
       { title: "AWS Full Course — freeCodeCamp", url: "https://www.youtube.com/watch?v=SOTamWNgDKc", desc: "Complete AWS course — EC2, S3, Lambda, IAM, RDS, CloudFormation and more from freeCodeCamp", isPlaylist: false },
     ],
   },
 ];
 
 const stats = [
-  { icon: FilmIcon, value: "4", label: "Videos" },
+  { icon: FilmIcon, value: "3", label: "Videos" },
   { icon: ClockIcon, value: "25+", label: "Hours" },
   { icon: SparklesIcon, value: "3", label: "Educators" },
 ];

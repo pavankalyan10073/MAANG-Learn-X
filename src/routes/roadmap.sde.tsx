@@ -3,6 +3,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CheckIcon, BookOpenIcon, Code2Icon, GraduationCapIcon, BrainIcon, LayersIcon, TargetIcon, BriefcaseIcon, SparklesIcon, DatabaseIcon, ArrowRightIcon, ExternalLinkIcon } from "@/components/icons";
+import { RoleRoadmap3D } from "@/data/role-roadmaps-3d";
 
 export const Route = createFileRoute("/roadmap/sde")({
   head: () => ({
@@ -61,6 +62,7 @@ function SDERoadmapPage() {
           {["FAANG Companies","Product-Based Companies","High Paying Startups","Remote Software Engineering Roles"].map(t=><Badge key={t} variant="secondary" className="text-[10px] font-medium">{t}</Badge>)}
         </div>
       </section>
+      <RoleRoadmap3D slug="sde" />
       <div className="space-y-8">
         {phases.map((phase)=>(
           <Card key={phase.label} className="relative overflow-hidden bg-card/60 backdrop-blur border-border p-5 sm:p-6 md:p-8">

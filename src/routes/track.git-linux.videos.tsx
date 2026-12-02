@@ -33,23 +33,29 @@ function getYoutubeThumb(url: string) {
 
 const videoGroups = [
   {
-    label: "Git & GitHub — Full Courses & Playlists",
+    label: "Git & GitHub — Courses",
     icon: "🎬",
     color: "from-orange-500 to-amber-600",
     items: [
-      { title: "Master Git & Github Series", url: "https://youtube.com/playlist?list=PLbtI3_MArDOlJ4036mWiUKaQToUS8MZVu&si=bsTWJ_f1ZxBCnY8l", desc: "Complete Git & GitHub playlist from basics to advanced workflows", isPlaylist: true },
-      { title: "Git & GitHub by freeCodeCamp", url: "https://youtu.be/mAFoROnOfHs?si=X0jVGlreLiuKt1vb", desc: "Full Git & GitHub course covering all essential concepts for beginners to pro" },
-      { title: "GitHub in Telugu | Complete Git & GitHub in 1 Hour", url: "https://youtu.be/KBOCCssL5B4?si=dwnq-e1LtOb99SR6", desc: "Complete Git & GitHub tutorial in Telugu — A to Z coverage" },
-      { title: "Master Git Today Course with AI Support", url: "https://unstop.com/courses/software-tools/master-git-today", desc: "AI-powered interactive Git course with hands-on practice and personalized learning" },
-      { title: "GitHub Workflow Mastery Course with AI Support", url: "https://unstop.com/courses/software-tools/github-workflow-mastery", desc: "Master GitHub workflows — PRs, CI/CD, code review and collaboration with AI support", isPlaylist: true },
+      {
+        title: "Git & GitHub Full Course",
+        url: "https://youtu.be/AB3J8ufDYHQ?si=Bf5Q965Zp_qTD2pE",
+        desc: "Complete Git & GitHub course — version control, branching, collaboration and workflows",
+        thumb: "https://i.ytimg.com/vi/AB3J8ufDYHQ/maxresdefault.jpg",
+      },
     ],
   },
   {
-    label: "Linux & Shell — Full Courses",
+    label: "Linux & Shell — Courses",
     icon: "🐧",
     color: "from-green-500 to-emerald-600",
     items: [
-      { title: "Complete Linux Course — CodeWithHarry", url: "https://youtu.be/_tCY-c-sPZc?si=SrNFEFtuCoIFhSB_", desc: "Complete Linux tutorial — from installation to advanced shell commands and system administration" },
+      {
+        title: "Linux Full Course",
+        url: "https://youtu.be/ldgl9Bd3lLg?si=3elaJRFUnQrtR5wn",
+        desc: "Complete Linux course — CLI, shell commands, permissions and system administration",
+        thumb: "https://i.ytimg.com/vi/ldgl9Bd3lLg/maxresdefault.jpg",
+      },
     ],
   },
 ];
@@ -147,7 +153,7 @@ function GitLinuxVideosPage() {
 
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {group.items.map((video) => {
-              const thumb = getYoutubeThumb(video.url);
+              const thumb = (video as any).thumb || getYoutubeThumb(video.url);
               return (
                 <a key={video.url} href={video.url} target="_blank" rel="noopener noreferrer" className="group/vid">
                   <Card className="overflow-hidden bg-card/60 backdrop-blur border-border hover:border-blue-500/40 transition-all duration-300 hover:shadow-[0_10px_40px_-10px_oklch(0.6_0.22_230/0.3)] h-full">

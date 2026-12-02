@@ -1,6 +1,6 @@
 import {
   Code2Icon, BrainIcon, NetworkIcon, DatabaseIcon, CpuIcon, GitBranchIcon, SigmaIcon,
-  CalculatorIcon, SparklesIcon, LayersIcon, CloudIcon, BarChart3Icon, WorkflowIcon, BookOpenIcon
+  CalculatorIcon, SparklesIcon, LayersIcon, CloudIcon, BarChart3Icon, WorkflowIcon, BookOpenIcon, BriefcaseIcon
 } from "@/components/icons";
 import type { ComponentType } from "react";
 
@@ -35,7 +35,7 @@ const r = (id: string, title: string, url: string, type: Resource["type"], sourc
 export const tracks: Track[] = [
   {
     slug: "dsa",
-    title: "DSA (300+ Problems)",
+    title: "DSA Course",
     tagline: "Topic-wise patterns, must-do problems & video solutions for MAANG.",
     icon: Code2Icon,
     color: "255",
@@ -528,7 +528,21 @@ export const tracks: Track[] = [
       },
     ],
   },
-
+  {
+    slug: "placement-package",
+    title: "Placement Package",
+    tagline: "Career & placement prep resources.",
+    icon: BriefcaseIcon,
+    color: "280",
+    image: "/tracks/dsa.png",
+    topics: [
+      {
+        id: "pp-overview",
+        title: "Overview",
+        summary: "Placement preparation overview.",
+        resources: [],
+      },
+    ],
+  },
 ];
-
 export const trackBySlug = (slug: string) => tracks.find((t) => t.slug === slug);
