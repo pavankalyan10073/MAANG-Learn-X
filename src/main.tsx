@@ -1,11 +1,16 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import { Router } from "@tanstack/react-router";
+import { RouterProvider, createRouter, createBrowserHistory } from "@tanstack/react-router";
 import { routeTree } from "./routeTree.gen";
 import "./styles.css";
 
+const router = createRouter({
+  routeTree,
+  history: createBrowserHistory(),
+});
+
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <Router routeTree={routeTree} />
+    <RouterProvider router={router} />
   </React.StrictMode>
 );
