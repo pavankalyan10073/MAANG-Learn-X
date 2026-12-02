@@ -56,7 +56,12 @@ export const Route = createRootRoute({
 });
 
 function RootShell({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <HeadContent />
+      {children}
+    </>
+  );
 }
 
 function RootComponent() {
