@@ -1,9 +1,12 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import { StartClient } from "@tanstack/react-start-client";
+import { Router } from "@tanstack/react-router";
+import { getRouter } from "./router";
+
+const router = getRouter();
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <StartClient />
+    <Router router={router} />
   </React.StrictMode>
 );
